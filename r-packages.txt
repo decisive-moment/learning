@@ -1,0 +1,27 @@
+# R packages used in this repo (installed globally, not in a venv).
+# Install / update with:
+#   Rscript -e 'p <- readLines("r-packages.txt"); p <- trimws(sub("#.*", "", p)); install.packages(p[p != ""], repos = "https://cloud.r-project.org")'
+# Then register the Jupyter kernel once per R version:
+#   Rscript -e 'IRkernel::installspec()'
+
+# Jupyter kernel
+IRkernel
+
+# Data wrangling and plotting
+dplyr
+tidyr
+ggplot2
+
+# Machine learning
+rpart.plot
+
+# Bayesian analysis
+LaplacesDemon
+mcmc
+rstan
+
+# Utilities (here: paths relative to the repo root)
+here
+
+# Profiling
+profvis
